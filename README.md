@@ -126,22 +126,11 @@ If you'd like to contribute to PlantDiseaseX, here are some guidelines:
 
 ## **License**
 
-PlantDiseaseX is released under the MIT License. See the **[LICENSE](https://github.com/AhmedMohamedGaber/PlantDiseaseX/blob/main/LICENSE)** file for details.
+PlantDiseaseX is released under the MIT License. See the **[LICENSE](https://github.com/AhmedMohamedGaber/PlantDiseaseX/blob/master/LICENSE)** file for details.
 
 ## **Authors and Acknowledgment**
 
 PlantDiseaseX was created by **[Ahmed Mohamed Gaber](https://github.com/AhmedMohamedGaber)**.
-
-Additional contributors include:
-
-- **[Contributor Name](https://github.com/contributor-name)**
-- **[Another Contributor](https://github.com/another-contributor)**
-
-Thank you to all the contributors for their hard work and dedication to the project.
-
-## **Code of Conduct**
-
-Please note that this project is released with a Contributor Code of Conduct. By participating in this project, you agree to abide by its terms. See the **[CODE_OF_CONDUCT.md](https://github.com/AhmedMohamedGaber/PlantDiseaseX/blob/main/CODE_OF_CONDUCT.md)** file for more information.
 
 ## **FAQ**
 
@@ -163,7 +152,7 @@ Please note that this project is released with a Contributor Code of Conduct. By
 
 **Q:** What license is PlantDiseaseX released under?
 
-**A:** PlantDiseaseX is released under the MIT License. See the **[LICENSE](https://github.com/AhmedMohamedGaber/PlantDiseaseX/blob/main/LICENSE)** file for details.
+**A:** PlantDiseaseX is released under the MIT License. See the **[LICENSE](https://github.com/AhmedMohamedGaber/PlantDiseaseX/blob/master/LICENSE)** file for details.
 
 ## **Changelog**
 
